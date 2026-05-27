@@ -1,5 +1,5 @@
 import './styles/index.css'
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import MainLayout from './components/layout/MainLayout.jsx'
 import CatalogPage from './pages/CatalogPage.jsx'
 import ComparePage from './pages/ComparePage.jsx'
@@ -11,7 +11,7 @@ function App() {
   return (
     <FavoritesProvider>
       <CompareProvider>
-        <BrowserRouter>
+        <HashRouter>
           <Routes>
             <Route path="/" element={<MainLayout />}>
               <Route index element={<Navigate to="catalog" replace />} />
@@ -20,7 +20,7 @@ function App() {
               <Route path="compare" element={<ComparePage />} />
             </Route>
           </Routes>
-        </BrowserRouter>
+        </HashRouter>
       </CompareProvider>
     </FavoritesProvider>
   )
