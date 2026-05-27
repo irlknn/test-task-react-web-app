@@ -1,0 +1,34 @@
+.favorites-page {
+  width: 100%;
+  padding: 24px 60px 40px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.favorites-page__header {
+  margin-bottom: 20px;
+}
+
+.favorites-page__header p {
+  max-width: 60ch;
+  color: var(--text);
+}
+
+.favorites-page__section {
+  display: grid;
+  gap: 16px;
+}
+
+.favorites-page__results-count {
+  color: var(--text);
+}
+
+.favorites-page__error {
+  color: #b42318;
+}
+
+@media (max-width: 1024px) {
+  .favorites-page {
+    padding: 20px;
+  }
+}
